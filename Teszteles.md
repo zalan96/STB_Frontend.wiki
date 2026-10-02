@@ -1,0 +1,1 @@
+Ez az elso STB wiki teszt remelem jol fogod erezni magad
